@@ -16,4 +16,4 @@ De Google Maps API key moet vooralsnog op vijf plaatsen in de broncode worden in
 
 # Hectometerpunten importeren #
 
-Importeren van hectometerpunten kan door het uitvoeren van *import_hectopunten.php*. Hierbij worden de hectometerpunten uit *hectopunten.csv* ingelezen. Zie *Hectopunten uit NWB.txt* hoe dit csv-bestand te maken. In plaats daarvan kan ook een kant-en-klare versie van hectopunten.csv worden gedownload via [Downloads](https://bitbucket.org/vcdh/scenariobrowser/downloads/). Deze versie is echter mogelijk niet actueel genoeg.
+Importeren van hectometerpunten kan door het uitvoeren van *import_hectopunten.php*. Hierbij worden de hectometerpunten uit *hectopunten.csv* ingelezen. Zie *Hectopunten uit NWB.txt* hoe dit csv-bestand te maken. In plaats daarvan kan ook een kant-en-klare versie van hectopunten.csv worden gedownload van http://scenariobrowser.vcdh.nl/hectopunten.csv. Deze versie is echter mogelijk niet actueel genoeg.
