@@ -12,7 +12,7 @@ Voer het script *install.php* uit om de benodigde database en -tabellen aan te m
 
 # Google Maps API key #
 
-De Google Maps API key moet vooralsnog op vijf plaatsen in de broncode worden ingevoerd. Vanwege #12 is er geen voornemen om dit handiger te maken. De API key moet worden ingevoerd in de bestanden *drip.php*, *index.php*, *scenario.php*, *schakeling.php* en *wegvak.php*. Hiervoor kun je zoeken naar *//maps.googleapis.com/maps/api/js?key=api-key* en dan *api-key* vervangen door de daadwerkelijke API key.
+De Google Maps API key moet vooralsnog op zes plaatsen in de broncode worden ingevoerd. Vanwege #12 is er geen voornemen om dit handiger te maken. De API key moet worden ingevoerd in de bestanden *drip.php*, *index.php*, *scenario.php*, *scenariovergelijken.php*, *schakeling.php* en *wegvak.php*. Hiervoor kun je zoeken naar *//maps.googleapis.com/maps/api/js?key=* en dan de daadwerkelijke API key invoegen achter *key=*.
 
 # Hectometerpunten importeren #
 
