@@ -4,15 +4,13 @@ Voor installatie van Scenariobrowser is een webserver met PHP en een MySQL/Maria
 
 # Configuratiebestanden #
 
-De configuratiebestanden *dbconnect.inc.php* en *mail.cfg.php* moeten handmatig worden aangemaakt. Deze kunnen gekopieerd worden van *dbconnect.inc.php.example* en *mail.cfg.php.example*.
+De configuratiebestanden *dbconnect.inc.php*, *mail.cfg.php* en *apikey.cfg.php* moeten handmatig worden aangemaakt. Deze kunnen gekopieerd worden van *dbconnect.inc.php.example*, *mail.cfg.php.example* en *apikey.cfg.php.example*.
+
+In *dbconnect.inc.php* moeten de databasecredentials worden opgegeven. In *mail.cfg.php* worden de instellingen voor het verzenden van email geconfigureerd; hierin kunnen naar wens alle mogelijke instellingen van PHPMailer worden gebruikt. In *apikey.cfg.php* wordt de Google Maps API key opgegeven; zonder key kan scenariobrowser wel worden gebruikt, maar wordt er een waarschuwing op iedere kaart getoond.
 
 # Databasetabellen en mappenstructuur aanmaken #
 
 Voer het script *install.php* uit om de benodigde database en -tabellen aan te maken. Dit script maakt ook de noodzakelijke directory's aan voor opslag van DRIP-afbeeldingen en scenariobijlagen.
-
-# Google Maps API key #
-
-De Google Maps API key moet vooralsnog op zes plaatsen in de broncode worden ingevoerd. Vanwege #12 is er geen voornemen om dit handiger te maken. De API key moet worden ingevoerd in de bestanden *drip.php*, *index.php*, *scenario.php*, *scenariovergelijken.php*, *schakeling.php* en *wegvak.php*. Hiervoor kun je zoeken naar *//maps.googleapis.com/maps/api/js?key=* en dan de daadwerkelijke API key invoegen achter *key=*.
 
 # Hectometerpunten importeren #
 
