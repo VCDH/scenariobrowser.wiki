@@ -1,5 +1,5 @@
 # Screenshots #
-Deze pagina bevat een aantal screenshots van Scenariobrowser. Voor een live-demo van de scenariobrowser als opzoektool kun je terecht op [scenariobrowser.vcdh.nl](http://scenariobrowser.vcdh.nl/).
+Deze pagina bevat een aantal screenshots van Scenariobrowser. Voor een live-demo van de scenariobrowser als opzoektool kun je terecht op [scenariobrowserdemo.vcdh.nl](http://scenariobrowserdemo.vcdh.nl/).
 
 ## Kaart ##
 De kaart met routedelen, DRIPs en hectometrering is de hoofdweergave. Aanklikken van een routedeel geeft een popup met de beschikbare scenario's.
